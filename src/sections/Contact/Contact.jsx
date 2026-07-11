@@ -4,7 +4,7 @@ import { Mail, Phone, MapPin, Download, Send } from "lucide-react";
 import { FaLinkedin, FaGithub } from "react-icons/fa";
 import Container from "../../Container/Container";
 import "./Contact.css";
-
+import emailjs from "@emailjs/browser";
 // Custom Magnetic Button Wrapper for Contact Section
 function MagneticWrapper({ children }) {
   const x = useMotionValue(0);
@@ -50,16 +50,42 @@ function Contact() {
     setFormData({ ...formData, [name]: value });
   };
 
-  const handleSubmit = (e) => {
-    e.preventDefault();
-    setFormStatus("sending");
-    
-    // Simulate API Call
+  const handleSubmit = async (e) => {
+  e.preventDefault();
+
+  setFormStatus("sending");
+
+  try {
+    await emailjs.send(
+      "service_or415xi",
+      "template_mccokuq",
+      {
+        from_name: formData.name,
+        from_email: formData.email, 
+        subject: formData.subject,
+        message: formData.message,
+      },
+     "UrcmMsuz7LrugqgzC"
+    );
+
+    setFormStatus("success");
+
+    setFormData({
+      name: "",
+      email: "",
+      subject: "",
+      message: "",
+    });
+
     setTimeout(() => {
-      setFormStatus("success");
-      setFormData({ name: "", email: "", subject: "", message: "" });
-    }, 1500);
-  };
+      setFormStatus(null);
+    }, 4000);
+
+  } catch (error) {
+    console.error(error);
+    setFormStatus("error");
+  }
+};
 
   const contactInfo = [
   {
