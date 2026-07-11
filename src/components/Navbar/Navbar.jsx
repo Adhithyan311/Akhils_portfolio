@@ -100,14 +100,8 @@ function Navbar() {
                   animate={{ opacity: 1, y: 0 }}
                   transition={{ delay: idx * 0.04 }}
                 >
-                <a
-  href="#"
-  onClick={() => {
-    alert("Clicked");
-    closeMenu();
-  }}
->
-  Home
+                 <a href={link.href} onClick={closeMenu}>
+  {link.name}
 </a>
                 </motion.li>
               ))}
