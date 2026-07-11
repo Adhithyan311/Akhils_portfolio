@@ -12,6 +12,17 @@ function Navbar() {
     const handleScroll = () => {
       setScrolled(window.scrollY > 50);
     };
+    useEffect(() => {
+  const handleResize = () => {
+    if (window.innerWidth > 900) {
+      setIsOpen(false);
+    }
+  };
+
+  window.addEventListener("resize", handleResize);
+
+  return () => window.removeEventListener("resize", handleResize);
+}, []);
 
     window.addEventListener("scroll", handleScroll);
 
@@ -20,7 +31,18 @@ function Navbar() {
 
   const toggleMenu = () => setIsOpen(!isOpen);
   const closeMenu = () => setIsOpen(false);
+  const handleNavClick = (href) => {
+  const section = document.querySelector(href);
 
+  if (section) {
+    section.scrollIntoView({
+      behavior: "smooth",
+      block: "start",
+    });
+  }
+
+  setIsOpen(false);
+};
  const navLinks = [
   { name: "Home", href: "#home" },
   { name: "About", href: "#story" },
@@ -54,7 +76,15 @@ function Navbar() {
           <ul className="nav-links desktop-only">
             {navLinks.map((link) => (
               <li key={link.name}>
-                <a href={link.href}>{link.name}</a>
+                <a
+  href={link.href}
+  onClick={(e) => {
+    e.preventDefault();
+    handleNavClick(link.href);
+  }}
+>
+  {link.name}
+</a>
               </li>
             ))}
           </ul>
@@ -86,9 +116,15 @@ function Navbar() {
                   animate={{ opacity: 1, y: 0 }}
                   transition={{ delay: idx * 0.04 }}
                 >
-                  <a href={link.href} onClick={closeMenu}>
-                    {link.name}
-                  </a>
+                  <a
+  href={link.href}
+  onClick={(e) => {
+    e.preventDefault();
+    handleNavClick(link.href);
+  }}
+>
+  {link.name}
+</a>
                 </motion.li>
               ))}
             </ul>
