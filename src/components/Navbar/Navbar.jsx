@@ -32,25 +32,7 @@ function Navbar() {
 
   const toggleMenu = () => setIsOpen(!isOpen);
   const closeMenu = () => setIsOpen(false);
-  const handleNavClick = (href) => {
-  const section = document.querySelector(href);
-
-  if (section) {
-    const navbarHeight = 90;
-
-    const y =
-      section.getBoundingClientRect().top +
-      window.pageYOffset -
-      navbarHeight;
-
-    window.scrollTo({
-      top: y,
-      behavior: "smooth",
-    });
-  }
-
-  setIsOpen(false);
-};
+  
  const navLinks = [
   { name: "Home", href: "#home" },
   { name: "About", href: "#story" },
@@ -84,13 +66,7 @@ function Navbar() {
           <ul className="nav-links desktop-only">
             {navLinks.map((link) => (
               <li key={link.name}>
-               <a
-  href={link.href}
-  onClick={(e) => {
-    e.preventDefault();
-    handleNavClick(link.href);
-  }}
->
+             <a href={link.href} onClick={closeMenu}>
   {link.name}
 </a>
               </li>
@@ -124,13 +100,7 @@ function Navbar() {
                   animate={{ opacity: 1, y: 0 }}
                   transition={{ delay: idx * 0.04 }}
                 >
-                  <a
-  href={link.href}
-  onClick={(e) => {
-    e.preventDefault();
-    handleNavClick(link.href);
-  }}
->
+                 <a href={link.href} onClick={closeMenu}>
   {link.name}
 </a>
                 </motion.li>
