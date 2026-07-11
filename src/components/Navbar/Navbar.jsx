@@ -36,9 +36,16 @@ function Navbar() {
   const section = document.querySelector(href);
 
   if (section) {
-    section.scrollIntoView({
+    const navbarHeight = 90;
+
+    const y =
+      section.getBoundingClientRect().top +
+      window.pageYOffset -
+      navbarHeight;
+
+    window.scrollTo({
+      top: y,
       behavior: "smooth",
-      block: "start",
     });
   }
 
@@ -77,7 +84,7 @@ function Navbar() {
           <ul className="nav-links desktop-only">
             {navLinks.map((link) => (
               <li key={link.name}>
-                <a
+               <a
   href={link.href}
   onClick={(e) => {
     e.preventDefault();
