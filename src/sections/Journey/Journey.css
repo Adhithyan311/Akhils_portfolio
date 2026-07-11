@@ -1,0 +1,306 @@
+/* ==========================================
+   JOURNEY SECTION
+   ========================================== */
+
+.journey {
+    position: relative;
+    padding: 120px 0;
+    overflow: hidden;
+}
+
+/* ==========================================
+   HEADING
+   ========================================== */
+
+.journey-heading {
+    max-width: 700px;
+    margin: 0 auto 80px;
+    text-align: center;
+}
+
+.journey-subtitle {
+    display: inline-block;
+    padding: 8px 20px;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.55);
+    border: 1px solid rgba(255, 255, 255, 0.8);
+    color: var(--color-primary);
+    font-size: .85rem;
+    font-weight: 600;
+    letter-spacing: .15em;
+    margin-bottom: 20px;
+    backdrop-filter: blur(20px);
+}
+
+.journey-heading h2 {
+    font-size: 3rem;
+    line-height: 1.2;
+    color: var(--color-heading);
+    font-weight: 600;
+}
+
+/* ==========================================
+   TIMELINE
+   ========================================== */
+
+.timeline {
+    position: relative;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+/* center line */
+.timeline::before {
+    content: "";
+    position: absolute;
+    left: 50%;
+    top: 0;
+    bottom: 0;
+    width: 2px;
+    transform: translateX(-50%);
+    background: linear-gradient(
+        to bottom,
+        transparent,
+        var(--color-primary),
+        transparent
+    );
+}
+
+/* ==========================================
+   TIMELINE ITEM
+   ========================================== */
+
+.timeline-item {
+    position: relative;
+    width: 50%;
+    margin-bottom: 60px;
+    display: flex;
+    box-sizing: border-box;
+}
+
+.timeline-item:last-child {
+    margin-bottom: 0;
+}
+
+.timeline-item.left {
+    left: 0;
+    padding-right: 60px;
+    justify-content: flex-end;
+}
+
+.timeline-item.right {
+    left: 50%;
+    padding-left: 60px;
+    justify-content: flex-start;
+}
+
+/* ==========================================
+   DOT
+   ========================================== */
+
+.timeline-dot {
+    position: absolute;
+    top: 50%;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    background: var(--color-primary);
+    border: 4px solid var(--color-card);
+    box-shadow:
+        0 0 0 8px rgba(182,143,96,.12),
+        0 0 25px rgba(182,143,96,.35);
+    z-index: 10;
+    animation: pulseDot 2.8s ease-in-out infinite;
+}
+
+.timeline-item.left .timeline-dot {
+    right: -10px;
+    transform: translateY(-50%);
+}
+
+.timeline-item.right .timeline-dot {
+    left: -10px;
+    transform: translateY(-50%);
+}
+
+/* ==========================================
+   CONNECTOR LINES
+   ========================================== */
+
+.timeline-item::after {
+    content: "";
+    position: absolute;
+    top: 50%;
+    width: 60px;
+    height: 2px;
+    background: linear-gradient(
+        90deg,
+        rgba(182,143,96,0),
+        rgba(182,143,96,.9),
+        rgba(182,143,96,.2)
+    );
+    filter: blur(.4px);
+    opacity: .9;
+    z-index: 1;
+}
+
+.timeline-item.left::after {
+    right: 0;
+    transform: translateY(-50%);
+}
+
+.timeline-item.right::after {
+    left: 0;
+    transform: translateY(-50%) scaleX(-1);
+}
+
+/* ==========================================
+   CARD
+   ========================================== */
+
+.timeline-card {
+    padding: 30px;
+    border-radius: 24px;
+    background: var(--color-card);
+    border: 1px solid var(--color-border);
+    box-shadow:
+        0 15px 45px rgba(0,0,0,.04),
+        0 10px 30px rgba(182,143,96,.06);
+    transition: all .4s ease;
+    width: 100%;
+    max-width: 440px;
+    box-sizing: border-box;
+    position: relative;
+    z-index: 2;
+    text-align: left;
+}
+
+.timeline-card:hover {
+    transform: translateY(-8px) scale(1.01);
+    border-color: rgba(182, 143, 96, 0.45);
+    box-shadow:
+        0 25px 55px rgba(0,0,0,.08),
+        0 15px 35px rgba(182,143,96,.12);
+}
+
+.timeline-year {
+    display: inline-block;
+    margin-bottom: 12px;
+    color: var(--color-primary);
+    font-weight: 700;
+    letter-spacing: .1em;
+    font-size: .85rem;
+}
+
+.timeline-card h3 {
+    font-size: 1.5rem;
+    color: var(--color-heading);
+    margin-bottom: 6px;
+    font-weight: 600;
+}
+
+.timeline-card h4 {
+    color: var(--color-text-light);
+    margin-bottom: 14px;
+    font-weight: 600;
+    font-size: .95rem;
+}
+
+.timeline-card p {
+    color: var(--color-text);
+    font-size: 0.92rem;
+    line-height: 1.6;
+    margin: 0;
+}
+
+/* ==========================================
+   MOBILE
+   ========================================== */
+
+@media(max-width:900px) {
+    .journey {
+        padding: 80px 0;
+    }
+    .journey-heading h2 {
+        font-size: 2.2rem;
+    }
+    .timeline::before {
+        left: 20px !important;
+        transform: translateX(-50%) !important;
+    }
+    .timeline-item {
+        width: 100% !important;
+        padding-left: 60px !important;
+        padding-right: 0 !important;
+        left: 0 !important;
+        margin-bottom: 40px;
+        justify-content: flex-start !important;
+    }
+    .timeline-dot {
+        left: 10px !important;
+        right: auto !important;
+    }
+    .timeline-item::after {
+        left: 20px !important;
+        right: auto !important;
+        width: 40px !important;
+        transform: translateY(-50%) !important;
+    }
+    .timeline-card {
+        max-width: 100%;
+    }
+}
+
+/* ==========================================
+   BACKGROUND TEXT
+   ========================================== */
+
+.journey-wrapper {
+    position: relative;
+}
+
+.journey-bg-text {
+    position: absolute;
+    top: -20px;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 8rem;
+    font-weight: 700;
+    letter-spacing: .25em;
+    color: rgba(182, 143, 96, 0.04);
+    pointer-events: none;
+    user-select: none;
+    white-space: nowrap;
+    z-index: 0;
+}
+
+.journey-heading,
+.timeline {
+    position: relative;
+    z-index: 2;
+}
+
+/* ==========================================
+   ANIMATIONS
+   ========================================== */
+
+@keyframes pulseDot {
+    0% {
+        transform: translateY(-50%) scale(1);
+        box-shadow:
+            0 0 0 8px rgba(182,143,96,.12),
+            0 0 20px rgba(182,143,96,.2);
+    }
+    50% {
+        transform: translateY(-50%) scale(1.15);
+        box-shadow:
+            0 0 0 12px rgba(182,143,96,.06),
+            0 0 35px rgba(182,143,96,.35);
+    }
+    100% {
+        transform: translateY(-50%) scale(1);
+        box-shadow:
+            0 0 0 8px rgba(182,143,96,.12),
+            0 0 20px rgba(182,143,96,.2);
+    }
+}

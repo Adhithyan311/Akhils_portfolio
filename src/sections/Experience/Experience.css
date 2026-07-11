@@ -1,0 +1,479 @@
+/* ===========================================
+   EXPERIENCE
+=========================================== */
+
+.experience {
+   padding:90px 0 120px;
+    background: #f8f6f3;
+}
+
+.experience-header{
+
+    position:relative;
+
+    text-align:center;
+
+    margin-bottom:60px;
+
+    z-index:2;
+    
+}
+
+.experience-subtitle {
+    color: #B68F60;
+    font-size: 14px;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    font-weight: 600;
+}
+
+.experience-header h2 {
+    margin: 20px 0;
+    font-size: 56px;
+    color: #2D241D;
+}
+
+.experience-header p {
+    max-width: 760px;
+    margin: auto;
+    color: #6E655D;
+    line-height: 1.8;
+    font-size: 17px;
+}
+
+/* ===========================================
+   CAREER HEADER
+=========================================== */
+
+.career-header {
+    text-align: center;
+    margin-bottom: 70px;
+}
+
+.section-tag {
+    display: inline-block;
+    color: #B68F60;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.career-header h2 {
+    margin: 18px 0;
+    font-size: 48px;
+    color: #2D241D;
+}
+
+.career-header p {
+    max-width: 720px;
+    margin: auto;
+    color: #6E655D;
+    line-height: 1.8;
+}
+
+/* ===========================================
+   TIMELINE
+=========================================== */
+
+.experience-timeline{
+    position:relative;
+    max-width:980px;
+    margin:40px auto 0;
+    padding-left:70px;
+}
+
+.experience-timeline::before{
+    content:"";
+    position:absolute;
+    left:24px;
+    top:0;
+    width:2px;
+    height:100%;
+    background:linear-gradient(
+        to bottom,
+        #b68f60 0%,
+        #d8c2a2 45%,
+        rgba(216,194,162,.25) 100%
+    );
+
+    transform-origin:top;
+    animation:timelineGrow 2s ease forwards;
+}
+
+@keyframes timelineGrow{
+
+0%{
+height:0;
+opacity:0;
+}
+
+100%{
+height:100%;
+opacity:1;
+}
+
+}
+/* ===========================================
+   CARD
+=========================================== */
+
+.experience-card{
+    position:relative;
+    margin-bottom:40px;
+}
+
+.experience-dot{
+
+position:absolute;
+
+left:-58px;
+
+top:42px;
+
+width:18px;
+
+height:18px;
+
+background:#b68f60;
+
+border:5px solid white;
+
+border-radius:50%;
+
+z-index:10;
+
+animation:pulseDot 2.5s infinite;
+
+box-shadow:
+0 0 0 rgba(182,143,96,.4);
+
+}
+
+@keyframes pulseDot{
+
+0%{
+
+box-shadow:
+0 0 0 0 rgba(182,143,96,.5);
+
+}
+
+70%{
+
+box-shadow:
+0 0 0 18px rgba(182,143,96,0);
+
+}
+
+100%{
+
+box-shadow:
+0 0 0 0 rgba(182,143,96,0);
+
+}
+
+}
+
+.experience-content{
+    background:#fff;
+    padding:38px;
+    border-radius:28px;
+    border:1px solid rgba(182,143,96,.12);
+    box-shadow:0 22px 55px rgba(0,0,0,.05);
+    transition:.35s;
+
+    width:100%;
+    height:auto;
+}
+.experience-content{
+
+transition:
+transform .45s cubic-bezier(.22,1,.36,1),
+box-shadow .45s,
+border-color .45s;
+
+}
+
+.experience-content:hover{
+
+transform:
+translateY(-12px)
+scale(1.02);
+
+border-color:#b68f60;
+
+box-shadow:
+0 35px 80px rgba(182,143,96,.22);
+
+}
+/* ===========================================
+   TOP ROW
+=========================================== */
+
+.experience-top {
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    margin-bottom:24px;
+
+}
+
+.experience-year{
+
+position:relative;
+
+overflow:hidden;
+
+}
+
+.experience-year::after{
+
+content:"";
+
+position:absolute;
+
+bottom:-6px;
+
+left:0;
+
+width:0;
+
+height:2px;
+
+background:#b68f60;
+
+transition:.5s;
+
+}
+
+.experience-content:hover .experience-year::after{
+
+width:100%;
+
+}
+
+.experience-duration{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:8px;
+
+    color:#6E655D;
+
+    font-size:15px;
+
+}
+
+/* ===========================================
+   TITLE
+=========================================== */
+
+.experience-content h3{
+
+    font-size:36px;
+
+    color:#2D241D;
+
+    margin-bottom:10px;
+
+}
+
+.experience-company,
+
+.experience-location{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:10px;
+
+    color:#5E554D;
+
+    margin-bottom:14px;
+
+    font-size:17px;
+
+}
+
+.experience-content p{
+
+    margin:28px 0;
+
+    line-height:1.9;
+
+    color:#5E554D;
+
+}
+
+/* ===========================================
+   SKILLS
+=========================================== */
+
+.experience-skills{
+
+    display:flex;
+
+    flex-wrap:wrap;
+
+    gap:12px;
+
+}
+
+.experience-skills span{
+
+transition:
+all .35s ease;
+
+cursor:default;
+
+}
+
+.experience-skills span:hover{
+
+transform:
+translateY(-5px);
+
+background:#b68f60;
+
+color:white;
+
+box-shadow:
+0 12px 24px rgba(182,143,96,.28);
+
+}
+
+/* ===========================================
+   RESPONSIVE
+=========================================== */
+
+@media(max-width:768px){
+
+.experience-timeline{
+
+padding-left:45px;
+
+}
+
+.experience-dot{
+
+left:-34px;
+
+}
+
+.experience-content{
+
+padding:28px;
+
+}
+
+.experience-top{
+
+flex-direction:column;
+
+align-items:flex-start;
+
+gap:10px;
+
+}
+
+.experience-content h3{
+
+font-size:28px;
+
+}
+
+.experience-header h2{
+
+font-size:40px;
+
+}
+
+.career-header h2{
+
+font-size:36px;
+
+}
+
+}
+.experience-card:last-child{
+    margin-bottom:0;
+}
+
+.experience-timeline{
+    padding-bottom:0;
+}
+.experience-content{
+
+position:relative;
+
+overflow:hidden;
+
+}
+
+.experience-content::before{
+
+content:"";
+
+position:absolute;
+
+top:0;
+
+left:-120%;
+
+width:60%;
+
+height:100%;
+
+background:linear-gradient(
+90deg,
+transparent,
+rgba(255,255,255,.55),
+transparent
+);
+
+transition:1s;
+
+}
+
+.experience-content:hover::before{
+
+left:160%;
+
+}
+.section-watermark{
+
+    position:absolute;
+
+    top:50%;
+
+    left:50%;
+
+    transform:translate(-50%,-50%);
+
+    font-size:170px;
+
+    font-weight:800;
+
+    letter-spacing:8px;
+
+    color:#2D241D;
+
+    opacity:.035;
+
+    pointer-events:none;
+
+    user-select:none;
+
+    white-space:nowrap;
+
+    z-index:0;
+
+}

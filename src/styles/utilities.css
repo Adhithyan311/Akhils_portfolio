@@ -1,0 +1,85 @@
+/* ==========================================
+   LAYOUT UTILITIES
+========================================== */
+
+.container {
+    width: min(92%, var(--container-width));
+    margin-inline: auto;
+}
+
+.flex {
+    display: flex;
+}
+
+.grid {
+    display: grid;
+}
+
+.center {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.section {
+    padding: var(--space-3xl) 0;
+}
+
+/* ==========================================
+   GLASS EFFECT
+========================================== */
+
+.glass {
+
+    background: var(--glass-bg);
+
+    backdrop-filter: var(--blur);
+
+    -webkit-backdrop-filter: var(--blur);
+
+    border: 1px solid var(--glass-border);
+
+    box-shadow: var(--shadow-md);
+}
+
+/* ==========================================
+   BUTTON RESET
+========================================== */
+
+.btn {
+
+    cursor: pointer;
+
+    border: none;
+
+    outline: none;
+
+    transition: var(--transition-normal);
+
+    font-family: inherit;
+}
+
+/* ==========================================
+   HOVER
+========================================== */
+
+.hover-lift {
+
+    transition: var(--transition-normal);
+}
+
+.hover-lift:hover {
+
+    transform: translateY(-6px);
+
+    box-shadow: var(--shadow-lg);
+}
+
+/* ==========================================
+   TEXT
+========================================== */
+
+.text-center {
+
+    text-align: center;
+}

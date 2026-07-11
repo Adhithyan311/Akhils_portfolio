@@ -1,0 +1,225 @@
+/* ============================================
+   GOOGLE FONTS
+============================================ */
+
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Inter:wght@300;400;500;600;700&display=swap');
+
+@import "./variables.css";
+
+
+/* ============================================
+   RESET
+============================================ */
+
+*,
+*::before,
+*::after{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+
+/* ============================================
+   HTML
+============================================ */
+
+html{
+    scroll-behavior:smooth;
+}
+
+
+/* ============================================
+   BODY
+============================================ */
+
+body{
+
+    font-family:var(--font-body);
+
+    background:var(--color-background);
+
+    color:var(--color-text);
+
+    line-height:1.7;
+
+    overflow-x:hidden;
+
+    -webkit-font-smoothing:antialiased;
+
+    text-rendering:optimizeLegibility;
+}
+
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    background-image: 
+        linear-gradient(to right, rgba(182, 143, 96, 0.03) 1px, transparent 1px);
+    background-size: 25% 100%;
+    pointer-events: none;
+    z-index: 0;
+}
+
+
+/* ============================================
+   CONTAINER
+============================================ */
+
+.container{
+
+    width:min(92%, var(--container-width));
+
+    margin-inline:auto;
+}
+
+
+/* ============================================
+   HEADINGS
+============================================ */
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6{
+
+    font-family:var(--font-heading);
+
+    color:var(--color-heading);
+
+    font-weight:700;
+
+    line-height:1.15;
+}
+
+
+/* ============================================
+   PARAGRAPH
+============================================ */
+
+p{
+
+    color:var(--color-text);
+
+    font-size:var(--fs-base);
+}
+
+
+/* ============================================
+   LINKS
+============================================ */
+
+a{
+
+    text-decoration:none;
+
+    color:inherit;
+}
+
+
+/* ============================================
+   LIST
+============================================ */
+
+ul{
+
+    list-style:none;
+}
+
+
+/* ============================================
+   BUTTON
+============================================ */
+
+button{
+
+    border:none;
+
+    outline:none;
+
+    cursor:pointer;
+
+    background:none;
+
+    font-family:inherit;
+}
+
+
+/* ============================================
+   IMAGE
+============================================ */
+
+img{
+
+    display:block;
+
+    width:100%;
+
+    user-select:none;
+}
+
+
+/* ============================================
+   INPUT
+============================================ */
+
+input,
+textarea{
+
+    font-family:inherit;
+
+    outline:none;
+}
+
+
+/* ============================================
+   SECTION
+============================================ */
+
+section{
+
+    padding:120px 0;
+
+    position:relative;
+}
+
+
+/* ============================================
+   SELECTION
+============================================ */
+
+::selection{
+
+    background:var(--color-primary);
+
+    color:white;
+}
+
+
+/* ============================================
+   SCROLLBAR
+============================================ */
+
+::-webkit-scrollbar{
+
+    width:6px;
+}
+
+::-webkit-scrollbar-track{
+
+    background:var(--color-background);
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:rgba(182, 143, 96, 0.4);
+
+    border-radius:999px;
+}
+
+::-webkit-scrollbar-thumb:hover{
+
+    background:var(--color-primary);
+}

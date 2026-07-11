@@ -1,0 +1,217 @@
+/* ===========================================
+   ACHIEVEMENTS SECTION
+=========================================== */
+
+.achievements {
+    padding:80px 0;
+    background: var(--color-background);
+    position: relative;
+    overflow: hidden;
+}
+
+.achievements-header{
+    position:relative;
+    text-align:center;
+    margin-bottom:80px;
+    overflow:hidden;
+}
+.achievements-subtitle {
+    display: inline-block;
+    padding: 6px 14px;
+    border-radius: 99px;
+    background: rgba(182, 143, 96, 0.05);
+    color: var(--color-primary);
+    font-size: 0.8rem;
+    font-weight: 600;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    margin-bottom: 15px;
+}
+
+.achievements-header h2 {
+    font-size: 3rem;
+    color: var(--color-heading);
+    margin: 0 0 16px 0;
+    letter-spacing: -1px;
+}
+
+.achievements-header p {
+    max-width: 650px;
+    margin: 0 auto;
+    color: var(--color-text);
+    font-size: 1.05rem;
+    line-height: 1.8;
+}
+
+/* ===========================================
+   GRID & CARD STYLING
+   =========================================== */
+
+.achievements-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.achievement-card {
+    position: relative;
+    background: rgba(255, 255, 255, 0.7);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border: 1px solid rgba(182, 143, 96, 0.12);
+    border-radius: 28px;
+    padding: 40px;
+    overflow: hidden;
+    transition: all 0.4s cubic-bezier(0.22, 1, 0.36, 1);
+    box-shadow: var(--shadow-sm);
+    display: flex;
+    gap: 25px;
+    align-items: flex-start;
+}
+
+.achievement-glow {
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(circle at 80% 20%, rgba(182, 143, 96, 0.06), transparent 50%);
+    opacity: 0;
+    transition: opacity 0.4s ease;
+    pointer-events: none;
+    z-index: 1;
+}
+
+.achievement-card:hover .achievement-glow {
+    opacity: 1;
+}
+
+.achievement-icon-wrapper {
+    width: 60px;
+    height: 60px;
+    border-radius: 18px;
+    background: linear-gradient(135deg, #ffffff 0%, #f7f0e8 100%);
+    color: var(--color-primary);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid rgba(182, 143, 96, 0.18);
+    box-shadow: 0 8px 20px rgba(182, 143, 96, 0.08);
+    flex-shrink: 0;
+    z-index: 2;
+    transition: all 0.4s ease;
+}
+
+.achievement-card:hover .achievement-icon-wrapper {
+    background: linear-gradient(135deg, var(--color-primary) 0%, #dca468 100%);
+    color: #ffffff;
+    box-shadow: 0 10px 25px rgba(182, 143, 96, 0.25);
+    transform: scale(1.05) rotate(-5deg);
+}
+
+.achievement-content {
+    z-index: 2;
+    flex-grow: 1;
+}
+
+.achievement-value {
+    font-size: 2.8rem;
+    font-weight: 700;
+    color: var(--color-primary);
+    line-height: 1.1;
+    letter-spacing: -1px;
+}
+
+.achievement-label {
+    font-size: 0.72rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: var(--color-text-light);
+    margin: 4px 0 12px;
+}
+
+.achievement-title {
+    font-size: 1.35rem;
+    color: var(--color-heading);
+    margin: 0 0 8px 0;
+    font-weight: 700;
+    letter-spacing: -0.2px;
+}
+
+.achievement-desc {
+    font-size: 0.95rem;
+    color: var(--color-text);
+    line-height: 1.7;
+    margin: 0;
+}
+
+/* ===========================================
+   RESPONSIVENESS
+   =========================================== */
+
+@media (max-width: 900px) {
+    .achievements-grid {
+        grid-template-columns: 1fr;
+        gap: 24px;
+    }
+
+    .achievement-card {
+        padding: 30px;
+    }
+}
+
+@media (max-width: 600px) {
+    .achievements {
+        padding: 100px 0;
+    }
+
+    .achievements-header h2 {
+        font-size: 2.4rem;
+    }
+
+    .achievement-card {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .achievement-value {
+        font-size: 2.4rem;
+    }
+
+    .achievement-title {
+        font-size: 1.2rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .achievements-header h2 {
+        font-size: 2rem;
+    }
+}
+.section-bg-text{
+    position:absolute;
+
+    top:50%;
+    left:50%;
+
+    transform:translate(-50%,-50%);
+
+    font-size:clamp(5rem,10vw,9rem);
+
+    font-weight:900;
+
+    letter-spacing:8px;
+
+    text-transform:uppercase;
+
+    color:#B68F60;
+
+    opacity:.05;
+
+    white-space:nowrap;
+
+    user-select:none;
+    pointer-events:none;
+
+    z-index:0;
+}

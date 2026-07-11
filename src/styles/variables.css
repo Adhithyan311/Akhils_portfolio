@@ -1,0 +1,154 @@
+/* ============================================
+   DESIGN TOKENS
+   Akhila Portfolio
+   ============================================ */
+
+:root {
+
+  /* ===============================
+     COLORS
+     =============================== */
+
+  --color-background: #F8F6F3;
+  --color-surface: rgba(255,255,255,0.72);
+  --color-card: #FFFFFF;
+
+  --color-primary: #B68F60;
+  --color-primary-light: #E5D5C0;
+  --color-secondary: #5C544E;
+
+  --color-heading: #2D241D;
+  --color-text: #6E655E;
+  --color-text-light: #9B928A;
+
+  --color-border: rgba(182,143,96,0.15);
+
+  --color-success: #4CAF50;
+  --color-warning: #F9A825;
+  --color-danger: #E53935;
+
+  --white: #FFFFFF;
+  --black: #000000;
+
+
+  /* ===============================
+     FONTS
+     =============================== */
+
+  --font-heading: "Playfair Display", serif;
+  --font-body: "Inter", sans-serif;
+
+
+  /* ===============================
+     FONT SIZES
+     =============================== */
+
+  --fs-xs: 0.75rem;
+  --fs-sm: 0.875rem;
+  --fs-base: 1rem;
+  --fs-md: 1.125rem;
+  --fs-lg: 1.4rem;
+  --fs-xl: 2rem;
+  --fs-2xl: 3rem;
+  --fs-3xl: 4rem;
+  --fs-4xl: 5rem;
+
+
+  /* ===============================
+     FONT WEIGHTS
+     =============================== */
+
+  --fw-light: 300;
+  --fw-normal: 400;
+  --fw-medium: 500;
+  --fw-semibold: 600;
+  --fw-bold: 700;
+
+
+  /* ===============================
+     SPACING
+     8px Grid System
+     =============================== */
+
+  --space-xs: .5rem;
+  --space-sm: 1rem;
+  --space-md: 1.5rem;
+  --space-lg: 2rem;
+  --space-xl: 3rem;
+  --space-2xl: 5rem;
+  --space-3xl: 7rem;
+
+
+  /* ===============================
+     BORDER RADIUS
+     =============================== */
+
+  --radius-sm: 10px;
+  --radius-md: 18px;
+  --radius-lg: 26px;
+  --radius-xl: 40px;
+  --radius-round: 999px;
+
+
+  /* ===============================
+     SHADOWS
+     =============================== */
+
+  --shadow-sm:
+      0 4px 10px rgba(0,0,0,.06);
+
+  --shadow-md:
+      0 10px 30px rgba(0,0,0,.08);
+
+  --shadow-lg:
+      0 20px 60px rgba(0,0,0,.12);
+
+  --shadow-glow:
+      0 0 30px rgba(182,143,96,.25);
+
+
+  /* ===============================
+     GLASS EFFECT
+     =============================== */
+
+  --glass-bg: rgba(255,255,255,.55);
+
+  --glass-border:
+      rgba(255,255,255,.35);
+
+  --blur: blur(18px);
+
+
+  /* ===============================
+     TRANSITIONS
+     =============================== */
+
+  --transition-fast: .25s ease;
+
+  --transition-normal: .45s ease;
+
+  --transition-slow: .8s ease;
+
+
+  /* ===============================
+     MAX WIDTH
+     =============================== */
+
+  --container-width: 1300px;
+
+
+  /* ===============================
+     NAVBAR
+     =============================== */
+
+  --navbar-height: 80px;
+
+
+  /* ===============================
+     Z INDEX
+     =============================== */
+
+  --z-cursor: 9999;
+  --z-navbar: 999;
+  --z-modal: 1000;
+}

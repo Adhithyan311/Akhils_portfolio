@@ -1,0 +1,99 @@
+.custom-cursor{
+    position:fixed;
+    top:0;
+    left:0;
+
+    width:18px;
+    height:18px;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    pointer-events:none;
+    z-index:99999;
+
+    color:#C69C5D;
+
+    margin-left:-9px;
+    margin-top:-9px;
+
+    will-change:transform;
+
+    filter:
+        drop-shadow(0 0 3px rgba(198,156,93,.45))
+        drop-shadow(0 0 8px rgba(198,156,93,.20));
+}
+
+.custom-cursor svg{
+
+    overflow:visible;
+
+    position:relative;
+
+    z-index:2;
+
+}
+
+.cursor-glow{
+
+    position:absolute;
+
+    width:22px;
+    height:22px;
+
+    border-radius:50%;
+
+    background:
+        radial-gradient(
+            circle,
+            rgba(198,156,93,.22) 0%,
+            rgba(198,156,93,.10) 45%,
+            transparent 75%
+        );
+
+    z-index:1;
+}
+
+.custom-cursor.hovered{
+
+    color:#D8AE6B;
+
+    filter:
+        drop-shadow(0 0 6px rgba(216,174,107,.55))
+        drop-shadow(0 0 12px rgba(216,174,107,.28));
+}
+
+.custom-cursor.hovered .cursor-glow{
+
+    width:28px;
+    height:28px;
+
+    background:
+        radial-gradient(
+            circle,
+            rgba(216,174,107,.30) 0%,
+            rgba(216,174,107,.12) 48%,
+            transparent 78%
+        );
+}
+
+html,
+body,
+*{
+    cursor:none !important;
+}
+
+@media (hover:none),(pointer:coarse){
+
+    .custom-cursor{
+        display:none;
+    }
+
+    html,
+    body,
+    *{
+        cursor:auto !important;
+    }
+
+}
