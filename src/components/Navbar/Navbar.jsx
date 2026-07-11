@@ -12,7 +12,13 @@ function Navbar() {
     const handleScroll = () => {
       setScrolled(window.scrollY > 50);
     };
-    useEffect(() => {
+    
+
+    window.addEventListener("scroll", handleScroll);
+
+    return () => window.removeEventListener("scroll", handleScroll);
+  }, []);
+  useEffect(() => {
   const handleResize = () => {
     if (window.innerWidth > 900) {
       setIsOpen(false);
@@ -23,11 +29,6 @@ function Navbar() {
 
   return () => window.removeEventListener("resize", handleResize);
 }, []);
-
-    window.addEventListener("scroll", handleScroll);
-
-    return () => window.removeEventListener("scroll", handleScroll);
-  }, []);
 
   const toggleMenu = () => setIsOpen(!isOpen);
   const closeMenu = () => setIsOpen(false);
