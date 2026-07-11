@@ -111,7 +111,7 @@
 
     gap:90px;
 
-    min-height:108vh;
+   min-height:100vh;
 
     z-index:2;
 
@@ -177,21 +177,15 @@
 .hero-title{
 
     display:flex;
-
     flex-direction:column;
 
-    font-size:6.3rem;
+    font-size:clamp(2.8rem,9vw,6.3rem);
 
-    line-height:.88;
+    line-height:.92;
 
-    letter-spacing:-5px;
+    letter-spacing:-2px;
 
-    font-weight:400;
-
-    color:#2e2118;
-
-    margin:18px 0;
-
+    word-break:break-word;
 }
 
 .hero-title span:last-child{
@@ -250,9 +244,11 @@
 
 }
 .portrait-wrapper{
-    position:relative;
-    width:500px;
-    height:620px;
+
+    width:min(100%,500px);
+    aspect-ratio:5/6.2;
+    height:auto;
+
 }
 /* ===========================================
    PORTRAIT GLOW
@@ -680,4 +676,86 @@
     .hero-title-word {
         margin-right: 15px;
     }
+}
+@media (max-width:768px){
+
+.hero{
+
+    min-height:auto;
+    padding:120px 0 60px;
+
+}
+
+.hero-wrapper{
+
+    grid-template-columns:1fr;
+
+    gap:50px;
+
+    min-height:auto;
+
+    text-align:center;
+
+}
+
+.hero-content{
+
+    align-items:center;
+
+}
+
+.hero-description{
+
+    max-width:100%;
+
+    padding:0;
+
+}
+
+.hero-title{
+
+    font-size:3.4rem;
+
+}
+
+.hero-role{
+
+    font-size:2rem;
+
+}
+
+.hero-profession{
+
+    font-size:1.2rem;
+
+}
+
+.portrait-wrapper{
+
+    width:90%;
+
+    max-width:320px;
+
+    margin:auto;
+
+}
+
+.hero-buttons{
+
+    width:100%;
+
+}
+
+.hero-buttons>*{
+
+    width:100%;
+
+}
+
+.hero-stats{
+
+    justify-content:center;
+
+}
+
 }

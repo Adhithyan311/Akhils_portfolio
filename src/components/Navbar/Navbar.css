@@ -1,12 +1,12 @@
 /* ===========================================
    NAVBAR
 =========================================== */
-
 .navbar{
     position:fixed;
-    top:28px;
+    top:20px;
     left:0;
     width:100%;
+    padding:0 20px;
     z-index:1000;
     pointer-events:none;
 }
@@ -16,6 +16,7 @@
 =========================================== */
 
 .navbar-wrapper{
+    width:100%;
     max-width:1280px;
     margin:0 auto;
 
@@ -255,4 +256,40 @@
     .mobile-toggle-btn {
         display: flex;
     }
+}
+@media(max-width:768px){
+
+.navbar{
+
+top:12px;
+padding:0 14px;
+
+}
+
+.navbar-wrapper{
+
+height:58px;
+padding:0 18px;
+border-radius:22px;
+
+}
+
+.logo-main{
+
+font-size:1.4rem;
+
+}
+
+.nav-links{
+
+display:none;
+
+}
+
+.mobile-toggle-btn{
+
+display:flex;
+
+}
+
 }
