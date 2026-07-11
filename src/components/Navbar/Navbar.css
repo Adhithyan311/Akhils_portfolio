@@ -7,7 +7,7 @@
     left:0;
     width:100%;
     padding:0 20px;
-    z-index:1000;
+   z-index: 999999;
     pointer-events:none;
 }
 
@@ -215,7 +215,7 @@
     box-shadow: 
         0 20px 40px rgba(0, 0, 0, 0.08),
         0 10px 20px rgba(182, 143, 96, 0.05);
-    z-index: 998;
+    z-index: 99999;
 }
 
 .mobile-nav-links {
